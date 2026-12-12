@@ -1,0 +1,9 @@
+{
+  "order": 3,
+  "id": "stratguard",
+  "journal_rejected": "Energy Geoscience",
+  "host_journal_plan": "Petroleum Geoscience",
+  "status": "remediated_ms_ready",
+  "manuscript": "StratGuard-PetroleumGeoscience-REALDATA-manuscript.docx",
+  "fully_registered": false
+}

@@ -1,0 +1,9 @@
+{
+  "order": 4,
+  "id": "leakgraph",
+  "journal_rejected": "Expert Systems with Applications",
+  "host_journal_plan": "Journal of Water Resources Planning and Management",
+  "status": "remediated_ms_ready",
+  "manuscript": "LeakGraph-WDN-REALDATA-manuscript.docx",
+  "fully_registered": false
+}

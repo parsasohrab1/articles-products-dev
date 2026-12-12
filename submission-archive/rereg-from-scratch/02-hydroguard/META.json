@@ -1,0 +1,15 @@
+{
+  "id": "hydroguard",
+  "status": "submitted_awaiting_result",
+  "host_journal": "Measurement",
+  "portal": "https://www.editorialmanager.com/meas/",
+  "manuscript": "HydroGuard-Measurement-REALDATA-manuscript.docx",
+  "cover_letter": "HydroGuard-Measurement-cover-letter.docx",
+  "figure_count": 6,
+  "reviewer_willingness": "YES",
+  "mdpi_decline_criteria": [
+    "discipline",
+    "novelty",
+    "general significance"
+  ]
+}
