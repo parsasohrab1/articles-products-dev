@@ -2,7 +2,7 @@
 
 ## Scope and confidence
 
-This report consolidates **48 manuscript records** with a full-text editorial decision or a transfer recommendation retrievable from the connected mailbox, dated 29 November–17 December 2026. A Gmail search returned an estimated **201 matching Editorial Manager threads**, many of which are submission acknowledgements, administrative messages or non-decision correspondence. This 48-record set is an incremental verified decision audit, **not a completed review of every historical email or every record in the I-Petro dashboard**.
+This report consolidates **49 manuscript records** with a full-text editorial decision or a transfer recommendation retrievable from the connected mailbox, dated 29 November–17 December 2026. A Gmail search returned an estimated **201 matching Editorial Manager threads**, many of which are submission acknowledgements, administrative messages or non-decision correspondence. This 49-record set is an incremental verified decision audit, **not a completed review of every historical email or every record in the I-Petro dashboard**.
 
 Only reasons present in retrieved editorial correspondence are attributed to editors. Where the email gives generic language, the report does not infer a scientific defect. “Transfer recommended” is not equivalent to an accepted transfer or a guaranteed publication.
 
@@ -59,6 +59,8 @@ Only reasons present in retrieved editorial correspondence are attributed to edi
 | CONENGPRAC-D-26-04646 | 2026-11-29 | Control Engineering Practice | rejected_methodological_depth | Editor-in-Chief says the paper lacks sufficient control technology and methodological depth and practical validation for an archival control journal; paper format also does not meet the journal's standards/requirements. | Either strengthen the control-method contribution and practical/field validation or retarget to building energy/energy efficiency journals; fix formatting before resubmission. |
 | ADVEI-D-26-13928 | 2026-11-29 | Advanced Engineering Informatics | rejected_submission_integrity | Revised submission declined without external review: abstract and cover letter claim an end-to-end clinical case study and measurable performance/explanation gains, while manuscript is only a literature synthesis/conceptual framework; results summarize published findings rather than an original evaluation; cover letter retains placeholders; reference list contains no Advanced Engineering Informatics articles despite claims. | Do not resubmit this assembled package. Rewrite around a real original clinical/technical evaluation, remove unsupported claims/placeholders, align abstract/cover letter/manuscript, and verify references. If no original evaluation exists, change article type and claims honestly. |
 
+| GEOEN47559 | 2026-11-24 | Geoenergy Science and Engineering | rejected_scope_rebranding_transferred | Editor declined because scope changed after rebranding of Journal of Petroleum Science and Engineering; no technical defect was stated. Transfer invitation was followed by same-title Energy Reports record EGYR-D-26-05440, received 2026-12-07 and returned for author corrections on 2026-12-16 (not rejected). | Do not resubmit to old GEOEN track. Complete author/affiliation metadata, coauthor confirmations and formatting corrections in active Energy Reports record EGYR-D-26-05440. |
+
 ## Technical work and readiness findings
 
 ### StratGuard — facies interpretation from real well logs
@@ -96,6 +98,16 @@ The log1p global model lowered median RMSE by about 5% and won at 6/7 stations. 
 
 A distinct five-gauge USGS protocol already present in this repository uses a different 2000–2014 training / 2015–2024 test split and log-flow metrics. Do not combine the two protocols' numbers; their datasets, splits, learners and reported metrics differ.
 
+### iEOR — enhanced oil recovery research prototype
+
+The mapped code repository is [Ai-ithub/iEOR](https://github.com/Ai-ithub/iEOR). A read-only audit found the original notebook source at a personal Colab path (/content/drive/MyDrive/oil2.csv), but that input file and its provenance are absent from the repository. The two committed CSVs contain 6,015 rows each; dfs.csv is standardised, while new_dfs.csv contains a date column that is blank in all 6,015 rows. A separate script explicitly generates one million synthetic samples from a hypothetical recovery formula. The two ONNX files have no model/data lineage manifest.
+
+The historical notebook reports R²=0.97, MAE=0.13 and MSE=0.03 on a transformed target. However, the standardisation and quantile transforms were fitted before train/test separation; the row order is not chronological; target-time feature availability is undefined; and BinaryAccuracy/Precision/Recall were configured for a regression target. These metrics are not accepted as physical-unit or field-validated performance evidence.
+
+**Readiness is provisionally TRL 2–3; TRL 4/5 is not substantiated.** The README's old 15% recovery uplift and 20–30% cost-reduction claims lack traceable field or simulator evidence and should not be used in RFPs or commercial materials. No production API, operator UI, SCADA/PLC integration or field pilot was found. Keep the product advisory-only and do not implement closed-loop injection control without a separate safety case.
+
+The code repository is owned under Ai-ithub and the current GitHub connector returned HTTP 403 for create/update operations despite exposing a positive push flag in metadata. No source-code changes were pushed to Ai-ithub/iEOR. The audit findings and a conservative remediation specification are recorded in [audits/IEOR-DATA-PROVENANCE-AND-TRL-2026-12-17.md](IEOR-DATA-PROVENANCE-AND-TRL-2026-12-17.md).
+
 ### Gas-turbine digital-twin article
 
 The mapped repository contains UCI gas-turbine data and prior TEY energy-prediction validation. The existing TRL evidence is component-specific; the inspected documentation does not validate NOx prediction, CO prediction to operational quality, fault diagnosis, RUL or closed-loop control as a complete deployed product. Do not upgrade the whole digital twin to TRL 5 on the TEY result alone.
@@ -112,9 +124,13 @@ A further dependency blocks deletion: the i-petro .gitmodules file points the ar
 
 ## I-Petro and spreadsheet synchronization
 
-I-Petro main includes the 48-record Gmail decision audit, an Articles dashboard subtab for decision reasons/transfer recommendations, the XLSX builder reconciliation layer, and a CSV export in exports/articles/gmail_decision_audit_2026-12-17.csv. The internal workbook is exports/articles/latest.xlsx.
+I-Petro main includes the 49-record Gmail decision audit, an Articles dashboard subtab for decision reasons/transfer recommendations, the XLSX builder reconciliation layer, and a 49-row CSV export in exports/articles/gmail_decision_audit_2026-12-17.csv. The internal workbook is exports/articles/latest.xlsx.
 
 The external Google Sheet was **not** edited. The Google Drive/Sheets connector still reports DISABLED_BY_ADMIN, and no live Sheets write capability is exposed. The CSV export is import-ready for the owner, but it is not proof of a remote spreadsheet update.
+
+## GEOEN → Energy Reports lineage
+
+GEOEN47559 was declined on 2026-11-24 solely because the post-rebranding Geoenergy Science and Engineering scope changed. An Elsevier transfer invitation was issued, and the same-title manuscript was subsequently received by Energy Reports on 2026-12-07 as EGYR-D-26-05440. The Energy Reports record was returned on 2026-12-16 for author metadata, affiliation, coauthor confirmation and formatting corrections. It is not a scientific rejection; finish the corrections in the active EGYR record and do not create a duplicate submission.
 
 ## Decisions / actions requiring owner attention
 
