@@ -49,3 +49,18 @@ Generated 2026-10-23. All repos are local; nothing was pushed unless stated. Pri
 - TERMINALS-JPSE-abstract-and-checklist.md
 
 Status/evidence of every product (TRL, real-data source, validation): dashboard tab Articles > Evidence.
+
+## Editorial and TRL reconciliation — 17 December 2026
+
+- `articles-stratguard-facies` main contains the FORCE 2020 class-conditional calibration, per-well/per-class audit metrics, CI and revised evidence. Current readiness is TRL 4, not TRL 5; see `stratguard-facies-energy-geoscience/TECHNICAL-STATUS-2026-12-17.md`.
+- The current StratGuard active editorial record is CAGEO-D-26-02428 (desk-rejected for missing a detailed Code Availability section and incomplete code/format checklist). ENGEOS-D-26-00436 is marked superseded; do not create a parallel submission.
+- `articles-hydrogate-streamflow` main contains real USGS data (7 gauges, 38,353 daily station-observations, 2010–2024), reproducible manifest and model comparison. Log1p global improves median RMSE; hydrograph-state gating has no consistent aggregate benefit. Current readiness remains TRL 4.
+- Two HydroGate public-data protocols are documented separately: the original five-gauge 2000–2014 / 2015–2024 evaluation and the new seven-gauge 2010–2024 evaluation. Do not pool their metrics.
+- `audits/2026-12-17-article-editorial-review.md` contains 48 verified Gmail editorial decision/transfer records from 29 Nov to 17 Dec 2026. This is an incremental verified set, not a complete historical review of every Gmail thread.
+- `scripts/migrate-articles-manuscripts-snapshot.ps1` provides a guarded source-archive migration path, but it refuses to run until the destination is private and checksum validation is enabled. No manuscript archive content was copied and no repository was deleted.
+- Both `articles-products-dev` and `articles-manuscripts` currently show Public visibility in GitHub; the source README says unpublished manuscripts must not be copied to a public destination. i-Petro's `articles/` Git submodule still points to `articles-manuscripts`.
+- External Google Sheet `1zHST0gALGMD8_cvnoCGHRGhCAn6j_feE` is recorded in i-Petro config, but the live sheet was not edited because Google Drive/Sheets connector access remains disabled by administrator. Import-ready CSV is under `i-petro/exports/articles/gmail_decision_audit_2026-12-17.csv`.
+
+## Visibility and data handling
+
+This repository currently reports Public visibility. Before archiving unpublished manuscripts or exposing reviewer/editorial correspondence, confirm the repository's intended audience and access policy. The 48-record report in `audits/` contains editorial decision summaries but no full email bodies.
