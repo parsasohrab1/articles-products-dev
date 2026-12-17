@@ -57,31 +57,31 @@
       "median_metrics": {
         "persistence": {
           "rmse": 8966.816,
-          "nse": -0.337
+          "nse": -0.337434
         },
         "raw_global": {
           "rmse": 7302.992,
-          "nse": 0.082
+          "nse": 0.081583
         },
         "raw_hard_gate": {
           "rmse": 7493.585,
-          "nse": 0.018
+          "nse": 0.018055
         },
         "raw_soft_gate": {
           "rmse": 7326.838,
-          "nse": 0.067
+          "nse": 0.067233
         },
         "log1p_global": {
           "rmse": 6940.78,
-          "nse": 0.215
+          "nse": 0.214654
         },
         "log1p_hard_gate": {
-          "rmse": 6982.1,
-          "nse": 0.184
+          "rmse": 6982.634,
+          "nse": 0.183965
         },
         "log1p_soft_gate": {
           "rmse": 6965.135,
-          "nse": 0.194
+          "nse": 0.194217
         }
       },
       "station_win_counts": {
@@ -93,6 +93,7 @@
       },
       "conclusion": "log1p global lowers median RMSE by approximately 5%, while state-gating does not show consistent aggregate benefit",
       "readiness": "TRL 4 retained; no hydrologist-reviewed field pilot or operating deployment documented",
+      "data_commit": "https://github.com/parsasohrab1/articles-hydrogate-streamflow/commit/7ee5c81eed9a08b13933c1e19bc63102387ed951",
       "note": "Distinct protocol from the five-gauge 2000–2014 training / 2015–2024 test experiment above; do not combine metrics or data."
     }
   ]
