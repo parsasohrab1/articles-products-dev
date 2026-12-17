@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-17",
   "product": "HydroGate",
   "real_data_source": "USGS NWIS daily mean discharge, five gauges, 2000–2024",
   "stations": [
@@ -29,5 +29,71 @@
     "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\articles-products-dev\\فایل مقالات اصلاح شده\\hydrogate-real-data\\improved_features.json",
     "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\articles-products-dev\\فایل مقالات اصلاح شده\\hydrogate-real-data\\RESULTS_AND_PATENTABILITY.md"
   ],
-  "rule": "Manuscript numbers must match metrics.csv / report.txt; no invented metrics."
+  "rule": "Manuscript numbers must match metrics.csv / report.txt; no invented metrics.",
+  "additional_protocols": [
+    {
+      "protocol_id": "USGS-7-gauge-2010-2024",
+      "updated": "2026-12-17",
+      "source_repository": "https://github.com/parsasohrab1/articles-hydrogate-streamflow",
+      "api": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items",
+      "parameter_code": "00060",
+      "statistic_code": "00003",
+      "requested_period": [
+        "2010-01-01",
+        "2024-12-31"
+      ],
+      "gauges": [
+        "01100000",
+        "01491000",
+        "01646500",
+        "02035000",
+        "03353000",
+        "05587450",
+        "07020500"
+      ],
+      "attempted_but_unavailable": "06765500",
+      "observations": 38353,
+      "evaluation": "7-day horizon; chronological 70/30 split at each gauge; persistence, raw global, raw hard/soft gate, and log1p global/hard/soft gate",
+      "median_metrics": {
+        "persistence": {
+          "rmse": 8966.816,
+          "nse": -0.337
+        },
+        "raw_global": {
+          "rmse": 7302.992,
+          "nse": 0.082
+        },
+        "raw_hard_gate": {
+          "rmse": 7493.585,
+          "nse": 0.018
+        },
+        "raw_soft_gate": {
+          "rmse": 7326.838,
+          "nse": 0.067
+        },
+        "log1p_global": {
+          "rmse": 6940.78,
+          "nse": 0.215
+        },
+        "log1p_hard_gate": {
+          "rmse": 6982.1,
+          "nse": 0.184
+        },
+        "log1p_soft_gate": {
+          "rmse": 6965.135,
+          "nse": 0.194
+        }
+      },
+      "station_win_counts": {
+        "log1p_global_vs_raw_global": "6/7",
+        "hard_gate_vs_raw_global": "1/7",
+        "soft_gate_vs_raw_global": "2/7",
+        "log1p_hard_gate_vs_log1p_global": "1/7",
+        "log1p_soft_gate_vs_log1p_global": "4/7"
+      },
+      "conclusion": "log1p global lowers median RMSE by approximately 5%, while state-gating does not show consistent aggregate benefit",
+      "readiness": "TRL 4 retained; no hydrologist-reviewed field pilot or operating deployment documented",
+      "note": "Distinct protocol from the five-gauge 2000–2014 training / 2015–2024 test experiment above; do not combine metrics or data."
+    }
+  ]
 }
