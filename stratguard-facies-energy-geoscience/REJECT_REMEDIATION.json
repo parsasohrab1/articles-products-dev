@@ -1,15 +1,30 @@
 {
-  "reject_journal": "Energy Geoscience",
-  "reject_id": "ENGEOS-D-26-00436",
-  "verbatim_theme": "insufficient scientific level and appeal",
-  "host": "Petroleum Geoscience",
-  "remediations": [
-    "Decision-cost framing (casing/perforation/correlation)",
-    "Worst-well vs marginal coverage as central claim",
-    "Quantified local-recalibration cost (coverage + set size)",
-    "Honest negative results (decode accuracy, SEG referral)",
-    "Six publication figures from measured SEG/FORCE numbers",
-    "Affiliation fixed to Petro Pala Toos, Tehran, Iran"
+  "reject_journal": "Computers and Geosciences",
+  "reject_id": "CAGEO-D-26-02428",
+  "decision_type": "desk_rejection_mandatory_submission_requirements",
+  "decision_date": "2026-12-14",
+  "exact_reason": "The manuscript was desk-rejected because the submission did not include a detailed Computer Code Availability section and the code repository/README was not considered sufficiently functional for the journal checklist. The editor allows a fresh submission after all requirements are completed.",
+  "previous_track": {
+    "journal": "Energy Geoscience",
+    "manuscript_id": "ENGEOS-D-26-00436",
+    "decision_theme": "insufficient scientific level and appeal",
+    "status": "superseded_by_CAGEO-D-26-02428",
+    "instruction": "Do not open a parallel submission under the superseded Energy Geoscience track."
+  },
+  "new_readiness_assessment": {
+    "product": "StratGuard",
+    "trl": 4,
+    "trl5_claim": false,
+    "rationale": "Latest FORCE 2020 run shows 88.6% mean coverage against a 90% target, minimum held-out-well coverage 80.8%, Dolomite coverage 67.0%, no held-out Limestone support, decoded accuracy below base accuracy, and 76.2% cost-aware referral. No geologist-reviewed operational pilot is documented."
+  },
+  "remediation": [
+    "Add a detailed Computer Code Availability section linking the functional public code repository and a versioned release.",
+    "Ensure README gives exact install, data, licence, execution and reproduction instructions.",
+    "Complete all editor checklist items: highlights, cover letter, authorship statement, manuscript length, single-column layout, line numbering, reference style, and embedded tables/figures.",
+    "Do not claim TRL 5 or operational qualification; align the abstract, results, figures and discussion with the latest FORCE 2020 validation.",
+    "Run multiple pre-registered seeds and leave-one-well-out evaluation; add per-class and worst-well uncertainty diagnostics.",
+    "Investigate Dolomite/Sand under-coverage, sparse Limestone support, and the loss in accuracy after grammar decoding.",
+    "Reduce and justify the 76.2% referral rate with a geologist-approved decision-cost matrix."
   ],
   "figures": [
     "fig01_mean_vs_worst_coverage.png",
@@ -19,5 +34,9 @@
     "fig05_referral.png",
     "fig06_set_size_cost.png"
   ],
-  "manuscript": "StratGuard-PetroleumGeoscience-REALDATA-manuscript.docx"
+  "manuscript": "StratGuard-PetroleumGeoscience-REALDATA-manuscript.docx",
+  "new_validation_repo": "https://github.com/parsasohrab1/articles-stratguard-facies",
+  "validation_run": "https://github.com/parsasohrab1/articles-stratguard-facies/actions/runs/50153277278",
+  "transfer_invitation_accepted": false,
+  "owner_action_required": "Complete the code availability and submission checklist before a new CAGEO submission; decide separately whether to use the optional transfer invitation."
 }
