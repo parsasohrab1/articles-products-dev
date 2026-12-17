@@ -89,7 +89,7 @@ Median RMSE (ft³/s) / median NSE across seven sites:
 - Raw hard gate: 7,493.59 / 0.018.
 - Raw soft gate: 7,326.84 / 0.067.
 - log1p global: 6,940.78 / 0.215.
-- log1p hard gate: 6,982.10 / 0.184.
+- log1p hard gate: 6,982.63 / 0.184.
 - log1p soft gate: 6,965.14 / 0.194.
 
 The log1p global model lowered median RMSE by about 5% and won at 6/7 stations. However, raw hard/soft gating beat the raw global model at only 1/7 and 2/7 sites respectively; log-gated variants did not improve median RMSE over log1p global. This is a mixed/negative result for the gating hypothesis, not a basis for a TRL 5 claim. Retain **TRL 4**; repeat rolling-origin tests, add hydrological and seasonal baselines, study flood/low-flow performance and obtain hydrologist review. CI test suite passed in run 50156627490; the real-USGS job is being re-run after a non-fast-forward push caused by concurrent main-branch commits. See the run and committed dataset outputs before citing the export as final: [run 50156627490](https://github.com/parsasohrab1/articles-hydrogate-streamflow/actions/runs/50156627490).
