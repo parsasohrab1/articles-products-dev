@@ -9,6 +9,8 @@ One folder per manuscript: the Word file, `figures/` and `figure_specs.json`. Th
 Figures are drawn from the numbers in each manuscript; experiments were not re-run while building the files. Check each venue's template and word limit, and submit only one paper per result set.
 
 | Folder | Title | Dashboard venue id | Figures | Words | State |
+
+| wreng-8097-asce-hold | Where Do Conformal Streamflow Forecast Intervals Fail? Gauge-Level and Flow-State Coverage on 120 USGS Gauges | Journal of Water Resources Planning and Management (ASCE), WRENG-8097 | 6 cited; absent from supplied PDF | — | **Correction hold — not upload-ready**: supplied submission PDF is incomplete; full methods/references and six figure assets are not present. Same-title records require reconciliation before any further upload. See [status audit](wreng-8097-asce-hold/STATUS.md) |
 |---|---|---|---|---|---|
 | damops-journal-of-hydrology | DamOps reservoir release study | s_els_journal_of_hydrology | 7 |  | Draft for author review; not submitted |
 | apexasset-rul-lower-bound | A Conservative Lower Bound on Remaining Useful Life as an Add-On to an Asset Life-Cycle Digital Twin: Evidence from NASA IMS Bearing Data | s_isie | 7 | 2091 | Already submitted on the dashboard; revision copy, do not submit again |
