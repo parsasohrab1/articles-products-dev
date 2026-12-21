@@ -1,0 +1,37 @@
+{
+  "journal": "Intelligence-Based Medicine",
+  "publisher": "Elsevier",
+  "homepage": "https://www.sciencedirect.com/journal/intelligence-based-medicine",
+  "portal": "Editorial Manager - verify exact URL in the journal Guide for Authors before submitting",
+  "product": "SmartTriage",
+  "code_repo": "https://github.com/parsasohrab1/inno-medical-triage",
+  "code_version": "v0.4.0 (commit 0ad4223)",
+  "author": "Mohammad Parsa Sohrabi",
+  "affiliation": "Parsa International Group, Istanbul, Turkey",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "title": "Smart Triage: a rule-based Emergency Severity Index decision-support and short-horizon arrival-forecasting laboratory prototype evaluated on synthetic emergency department data",
+  "abstract_words": 338,
+  "references": 22,
+  "figures_embedded": 4,
+  "figures": [
+    "fig1_confusion.png",
+    "fig2_triage_rates.png",
+    "fig3_forecast.png",
+    "fig4_architecture.png"
+  ],
+  "metrics_mean_3seeds": {
+    "within_one": 0.9937,
+    "exact": 0.9252,
+    "undertriage": 0.0132,
+    "forecast_mae_gain": 0.2585
+  },
+  "data_scope": "synthetic data only; TRL 4 laboratory prototype; no clinical validation claimed",
+  "status": "pack_ready",
+  "prior_registration": {
+    "manuscript_id": "IJMEDI-D-26-07707",
+    "registered_local": "2026-12-12",
+    "status": "registered_do_not_resubmit",
+    "action_required": "resolve prior registration (continue review or withdraw) before submitting to avoid dual submission"
+  },
+  "updated": "2026-12-21T15:47:35+03:30"
+}

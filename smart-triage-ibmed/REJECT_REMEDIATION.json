@@ -1,0 +1,15 @@
+{
+  "remediation": "Rebuilt for Intelligence-Based Medicine: all JIMH/JMIR-era traces removed; 6 misleading placeholder figures replaced by 4 figures computed from actual code outputs; all 12 numeric results reproduced from repo v0.4.0 validate (commit 0ad4223); 22 references verified against PubMed/Crossref; TRL-4 synthetic-only scope stated explicitly; AI-assistance disclosure included in Declarations",
+  "previous_pack": "smart-triage-jimh",
+  "previous_host_note": "smart-triage registered 2026-12-12 as IJMEDI-D-26-07707 (registered_do_not_resubmit) - resolve before resubmitting elsewhere",
+  "target_host": "Intelligence-Based Medicine (Elsevier)",
+  "figs": [
+    "fig1_confusion.png",
+    "fig2_triage_rates.png",
+    "fig3_forecast.png",
+    "fig4_architecture.png"
+  ],
+  "ms": "Manuscript_SmartTriage_REVISED.docx",
+  "revision_report": "Revision_Report_SmartTriage.docx",
+  "updated": "2026-12-21T15:47:35+03:30"
+}
