@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T15:10",
+  "updated": "2026-12-22T17:00",
   "policy": "All rejected articles must be rewritten from product repo evidence and registered from scratch at a host journal.",
   "need_rereg_count": 23,
   "ready_count": 23,
@@ -221,10 +221,10 @@
       "journal": "Geoenergy Science and Engineering",
       "title": "Field-grouped sets for historical enhanced-oil-recovery families",
       "stage": "fixing",
-      "reason": "رد شد؛ ۲۳ نوامبر ۲۰۲۶. پیشنهاد انتقال، بدون تأیید مقصد.",
+      "reason": "رد به دلیل عدم تطابق با حوزه موضوعی ژورنال (Out of Scope)؛ ۲۳ نوامبر ۲۰۲۶. پیشنهاد انتقال ثبت شده بود، اما مقصد انتقال تأیید نشده است.",
       "reg": "GEOEN47559",
       "pdf": "GEOEN47559.pdf",
-      "next": "رفع باگ و ثبت مقصد جدید",
+      "next": "به Geoenergy Science and Engineering ارسال مجدد نشود؛ مقصد جایگزین فقط پس از بررسی مستقل Aims & Scope انتخاب شود.",
       "product_folder": "eorscreen-field-sets",
       "product_manuscripts": [
         "eorscreen-field-sets-manuscript.docx",
@@ -236,7 +236,10 @@
       ],
       "has_portal_file": true,
       "has_product_ms": true,
-      "ready_to_rereg": true
+      "ready_to_rereg": true,
+      "red_list": true,
+      "red_list_reason": "Repeated scope mismatch; hard exclusion for future journal selection.",
+      "red_list_updated": "2026-12-22"
     },
     {
       "no": "23",
