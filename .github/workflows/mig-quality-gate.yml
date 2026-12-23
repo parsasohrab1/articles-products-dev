@@ -1,0 +1,32 @@
+name: MIG quality-gate validation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "quality-gate/**"
+      - "scripts/validate_mig_audits.py"
+      - "tests/test_validate_mig_audits.py"
+      - ".github/workflows/mig-quality-gate.yml"
+  pull_request:
+    paths:
+      - "quality-gate/**"
+      - "scripts/validate_mig_audits.py"
+      - "tests/test_validate_mig_audits.py"
+      - ".github/workflows/mig-quality-gate.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate audit records
+        run: python scripts/validate_mig_audits.py
+      - name: Run validator regression tests
+        run: python -m unittest discover -s tests -p "test_validate_mig_audits.py" -v
