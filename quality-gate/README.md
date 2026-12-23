@@ -24,6 +24,9 @@ Translate the visual guidance shared on 2026-12-23 into a repeatable, evidence-f
 
 A tool result is never a substitute for scientific peer review. A passing automated scan does not certify truth, novelty, ethics approval or journal acceptance.
 
+## Latest portfolio scan
+See [PORTFOLIO_SCAN_2026-12-23.md](PORTFOLIO_SCAN_2026-12-23.md) for the read-only inventory of 21 manuscript DOCX files, the priority structural findings, and the remediation queue. All manuscripts remain NOT_ASSESSED until evidence review and human sign-off.
+
 ## Portfolio application
 Every manuscript in the archive receives an audit record. Priority is: in-progress/draft/revision-required manuscripts; returned or rejected manuscripts being remediated; submitted manuscripts only for correction packages without changing portal state; archived/withdrawn records as read-only history.
 
