@@ -50,3 +50,7 @@ The article registry and editorial source-of-truth in i-Petro remain authoritati
 7. Author confirmation for declarations and unresolved decisions.
 8. Generate a remediation queue and review report; do not overwrite source manuscripts.
 9. Re-run checks on the revised version and retain an audit trail.
+
+## Live portfolio connection
+
+The operational dashboard and editorial registry remain in [i-Petro](https://github.com/parsasohrab1/i-petro). The current read-only structural inventory is [the 21-file DOCX scan](https://github.com/parsasohrab1/i-petro/blob/main/outputs/manuscript_quality_gate_docx_inventory.json). Four design-oriented manuscripts have a separate [priority human-review queue](https://github.com/parsasohrab1/i-petro/blob/main/data/manuscript_quality_gate_priority_queue.json). These are triage signals only; all four and all other inventory entries remain NOT_ASSESSED until document-level evidence review and human sign-off.
