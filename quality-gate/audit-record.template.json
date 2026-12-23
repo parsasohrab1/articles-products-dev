@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "manuscript_id": "REPLACE_WITH_REGISTRY_ID",
+  "title": "REPLACE_WITH_EXACT_MANUSCRIPT_TITLE",
+  "audit_date": "2026-12-23",
+  "editorial_status": null,
+  "target_venue": null,
+  "source_snapshot": {
+    "path": "relative/path/to/original-manuscript.docx",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "immutable": true,
+    "version_note": "Replace with the actual source hash and version."
+  },
+  "linked_product": null,
+  "gate": {
+    "outcome": "NOT_ASSESSED",
+    "human_review_required": true,
+    "human_signoff": {
+      "signed": false,
+      "reviewer": null,
+      "signed_at": null,
+      "scope": null
+    },
+    "critical_blockers": [],
+    "author_decisions_required": []
+  },
+  "checks": [
+    {
+      "rule_id": "NUM-01",
+      "status": "NOT_RUN",
+      "evidence_refs": [],
+      "note": null
+    },
+    {
+      "rule_id": "REF-01",
+      "status": "NOT_RUN",
+      "evidence_refs": [],
+      "note": null
+    },
+    {
+      "rule_id": "FIG-01",
+      "status": "NOT_RUN",
+      "evidence_refs": [],
+      "note": null
+    },
+    {
+      "rule_id": "MET-01",
+      "status": "NOT_RUN",
+      "evidence_refs": [],
+      "note": null
+    },
+    {
+      "rule_id": "DAT-01",
+      "status": "NOT_RUN",
+      "evidence_refs": [],
+      "note": null
+    },
+    {
+      "rule_id": "CLM-01",
+      "status": "NOT_RUN",
+      "evidence_refs": [],
+      "note": null
+    },
+    {
+      "rule_id": "REP-01",
+      "status": "NOT_RUN",
+      "evidence_refs": [],
+      "note": null
+    },
+    {
+      "rule_id": "NOV-01",
+      "status": "NOT_RUN",
+      "evidence_refs": [],
+      "note": null
+    },
+    {
+      "rule_id": "ETH-01",
+      "status": "NOT_RUN",
+      "evidence_refs": [],
+      "note": null
+    },
+    {
+      "rule_id": "SUB-01",
+      "status": "NOT_RUN",
+      "evidence_refs": [],
+      "note": null
+    }
+  ],
+  "evidence_classification": [],
+  "findings": [],
+  "numeric_reconciliation": [],
+  "references": [],
+  "author_confirmations": {},
+  "reproducibility": {},
+  "change_log": []
+}
