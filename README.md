@@ -54,3 +54,8 @@ The folders `hvac-opening-hours` and `gas-distribution-forecast` also contain th
 A new evidence-first quality-gate product specification is maintained in [quality-gate/](quality-gate/README.md). It defines numeric consistency, reference integrity, figure/table review, methods transparency, data provenance, claim calibration, reproducibility, novelty, ethics and submission compliance.
 
 The per-manuscript audit template and rollout register are included in that folder. This is a protocol and product scaffold, not a claim that every manuscript has already been audited. Active drafts and correction packages are first priority; submitted and historical records remain read-only unless a verified editorial decision authorizes revision. All unreviewed items remain NOT_ASSESSED.
+
+
+## Quality gate
+
+The evidence-first Manuscript Integrity Gate (MIG) protocol is documented in [quality-gate/README.md](quality-gate/README.md). Audit records use [the JSON schema](quality-gate/audit-record.schema.json) and can be validated with `python scripts/validate_mig_audits.py`. Structural inventory is triage only; every manuscript remains NOT_ASSESSED until source evidence and human review are complete.
