@@ -1,0 +1,156 @@
+{
+  "product": "Manuscript Integrity Gate",
+  "version": "0.1.0",
+  "created": "2026-12-23",
+  "rules": [
+    {
+      "id": "NUM-01",
+      "area": "numeric_consistency",
+      "severity": "critical",
+      "check": "Compare numeric claims in abstract, body, tables, figures, captions, supplement and conclusion; reconcile units, denominators, rounding and time windows.",
+      "evidence_required": [
+        "source_locations",
+        "recomputed_values_or_reason_not_recomputed"
+      ],
+      "auto_check": "candidate_detection_only"
+    },
+    {
+      "id": "REF-01",
+      "area": "reference_integrity",
+      "severity": "critical",
+      "check": "Resolve each citation to a primary or authoritative source; verify metadata and that the cited source supports the claim.",
+      "evidence_required": [
+        "citation_key",
+        "doi_or_url",
+        "verification_status",
+        "claim_support"
+      ],
+      "auto_check": "metadata_candidate_only"
+    },
+    {
+      "id": "FIG-01",
+      "area": "figures_tables",
+      "severity": "major",
+      "check": "Check legibility, units, axes, legends, sample sizes, uncertainty, provenance, caption completeness and consistency with underlying data.",
+      "evidence_required": [
+        "asset_path",
+        "caption",
+        "data_source",
+        "validation_note"
+      ],
+      "auto_check": "visual_and_numeric_review"
+    },
+    {
+      "id": "MET-01",
+      "area": "methods",
+      "severity": "critical",
+      "check": "State study design, data source, inclusion/exclusion, sample size, groups/controls, split strategy, preprocessing, assumptions, software and reproducibility.",
+      "evidence_required": [
+        "design",
+        "n",
+        "groups",
+        "controls",
+        "splits",
+        "assumptions",
+        "software"
+      ],
+      "auto_check": "presence_only"
+    },
+    {
+      "id": "DAT-01",
+      "area": "data_provenance",
+      "severity": "critical",
+      "check": "Label real observed, public benchmark, synthetic, simulated, derived and hypothetical data separately; retain provenance and license.",
+      "evidence_required": [
+        "dataset_name",
+        "source_url_or_identifier",
+        "data_type",
+        "license",
+        "time_period"
+      ],
+      "auto_check": "presence_only"
+    },
+    {
+      "id": "CLM-01",
+      "area": "claim_calibration",
+      "severity": "critical",
+      "check": "Ensure conclusions and abstract claims do not exceed sample, validation, causal design or external validity.",
+      "evidence_required": [
+        "claim",
+        "supporting_result",
+        "limitation",
+        "reviewer_decision"
+      ],
+      "auto_check": "human_review_required"
+    },
+    {
+      "id": "REP-01",
+      "area": "reproducibility",
+      "severity": "major",
+      "check": "Record code/version, environment, seeds, preprocessing, baselines, sensitivity/ablation and a reproducible path to key results.",
+      "evidence_required": [
+        "code_version",
+        "environment",
+        "seed",
+        "baseline",
+        "reproduction_command"
+      ],
+      "auto_check": "presence_only"
+    },
+    {
+      "id": "NOV-01",
+      "area": "novelty",
+      "severity": "major",
+      "check": "State a bounded novelty delta against recent directly relevant work and explain what is new beyond application of a known model.",
+      "evidence_required": [
+        "closest_prior_work",
+        "difference",
+        "evidence"
+      ],
+      "auto_check": "human_review_required"
+    },
+    {
+      "id": "ETH-01",
+      "area": "ethics_and_declarations",
+      "severity": "critical",
+      "check": "Verify ethics/IRB, consent, data permissions, funding, conflicts, author contributions and affiliations; author confirmation required.",
+      "evidence_required": [
+        "ethics_status",
+        "consent_status",
+        "funding_confirmation",
+        "conflict_confirmation",
+        "author_confirmation"
+      ],
+      "auto_check": "author_confirmation_required"
+    },
+    {
+      "id": "SUB-01",
+      "area": "submission_compliance",
+      "severity": "major",
+      "check": "Verify journal scope, current author instructions, word/figure limits, article type, duplicate/exclusivity state and journal red list.",
+      "evidence_required": [
+        "journal",
+        "scope_check_date",
+        "instructions_url",
+        "word_count",
+        "figure_count",
+        "exclusive_submission_check",
+        "red_list_check"
+      ],
+      "auto_check": "human_review_required"
+    }
+  ],
+  "outcomes": [
+    "BLOCKED",
+    "NEEDS_AUTHOR",
+    "REVISION_REQUIRED",
+    "PASS_WITH_NOTES",
+    "NOT_ASSESSED"
+  ],
+  "safeguards": [
+    "No fabricated data, experiments, metrics, references, DOI or approvals.",
+    "No automatic journal portal submission or withdrawal.",
+    "No claim of TRL5 or real-world validation without evidence.",
+    "Never overwrite original manuscript files."
+  ]
+}
