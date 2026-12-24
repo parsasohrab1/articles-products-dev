@@ -57,6 +57,12 @@ def validate(record: dict, source: Path) -> list[str]:
                     "PASS_WITH_NOTES requires reviewer and signed_at")
         if outcome == "BLOCKED":
             require(bool(gate.get("critical_blockers")), "BLOCKED requires at least one critical blocker")
+        if outcome == "NEEDS_AUTHOR":
+            require(bool(gate.get("author_decisions_required")),
+                    "NEEDS_AUTHOR requires at least one explicit author decision")
+        if outcome == "REVISION_REQUIRED":
+            require(bool(record.get("findings")),
+                    "REVISION_REQUIRED requires at least one documented finding")
 
     checks = record.get("checks")
     require(isinstance(checks, list), "checks must be an array")
