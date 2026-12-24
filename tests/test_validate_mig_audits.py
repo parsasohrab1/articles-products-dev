@@ -42,5 +42,15 @@ class ValidateMigAuditTests(unittest.TestCase):
         errors = validate(self.record, Path("demo.json"))
         self.assertTrue(any("requires at least one critical blocker" in e for e in errors))
 
+    def test_needs_author_requires_explicit_decision(self):
+        self.record["gate"]["outcome"] = "NEEDS_AUTHOR"
+        errors = validate(self.record, Path("demo.json"))
+        self.assertTrue(any("requires at least one explicit author decision" in e for e in errors))
+
+    def test_revision_required_requires_documented_finding(self):
+        self.record["gate"]["outcome"] = "REVISION_REQUIRED"
+        errors = validate(self.record, Path("demo.json"))
+        self.assertTrue(any("requires at least one documented finding" in e for e in errors))
+
 if __name__ == "__main__":
     unittest.main()
