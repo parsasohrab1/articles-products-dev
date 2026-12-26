@@ -34,3 +34,17 @@ The i-Petro registry records the same exact title under WRENG-8097 and related r
 - Original Figures 1–6 at publication resolution and their underlying data / plotting scripts.
 - Full reference list and complete methods/results sections.
 - Exact prior ASCE manuscript ID and confirmation of which same-title journal record is to remain active.
+
+## Version 3 — 2026-12-26 (corrections completed)
+
+Version 3 of the manuscript was prepared from the authoritative source DOCX and Figures 1–6 supplied by the author. Files are in `version-3-2026-12-26/`:
+
+- `WRENG-8097-manuscript-v3-2026-12-26.docx` / `.pdf` — corrected manuscript: continuous line numbering (1–208), double-spaced, single-column, US Letter 1-inch margins, Times New Roman 12 pt, first-page author byline, Data Availability Statement before Acknowledgments/References, Figures 1–6 embedded and Tables 1–2 present.
+- `WRENG-8097-cover-letter-v3-2026-12-26.docx` / `.pdf`
+- `WRENG-8097-change-and-comparison-report-v3-2026-12-26.docx` / `.pdf` — ASCE checklist (11/11 PASS), change list, unchanged-results comparison table, unresolved items.
+
+Text changes in v3: internal administrative notes and prior-journal selection history removed from the manuscript text; Introduction and new Section 5.1 strengthened (flood warning, reservoir operation, planning implications — derived from existing measured numbers only); Limitations expanded with explicit disclosure that no sensitivity/resampling analysis was performed (per-gauge result files unavailable); Data Availability Statement made accurate to the current repository state (deposit pending; materials available from the corresponding author upon request); Pedregosa et al. (2011) now cited in Methods.
+
+All previously reported numerical results are unchanged (comparison table in the report).
+
+**Still open (author actions, deliberately not performed):** verify author byline against Editorial Manager; deposit gauge list / code / result files in the online repository or keep the "upon reasonable request" wording; answer the prior-ASCE-submission question with the exact previous manuscript number; reconcile duplicate records (HEENG-7366, HEENG-7369, HYDROL91215). No Editorial Manager action was taken.
