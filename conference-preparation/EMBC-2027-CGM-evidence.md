@@ -11,7 +11,7 @@ This is a technical preparation/checklist record, not manuscript text, a submiss
 
 ## Verifiable engineering evidence
 
-- Product: [EndoMind360 GlycoAI change, PR #3](https://github.com/parsasohrab1/inno-endme-sorush/pull/3), [commit 29d67d4](https://github.com/parsasohrab1/inno-endme-sorush/commit/29d67d436dc4ea8055109911faa34a862e87cc3c) (feature branch; merge/CI pending).
+- Product: [EndoMind360 GlycoAI change, PR #3](https://github.com/parsasohrab1/inno-endme-sorush/pull/3), [commit 29d67d4](https://github.com/parsasohrab1/inno-endme-sorush/commit/29d67d436dc4ea8055109911faa34a862e87cc3c) (push and pull-request CI succeeded; merged to main as [cddf278](https://github.com/parsasohrab1/inno-endme-sorush/commit/cddf2783eff1436721b874762abad787de04bc4e)).
 - [Aggregate evidence and provenance](https://github.com/parsasohrab1/inno-endme-sorush/blob/29d67d436dc4ea8055109911faa34a862e87cc3c/docs/validation/cgm_forecast_evidence.json).
 - [Reproducible script](https://github.com/parsasohrab1/inno-endme-sorush/blob/29d67d436dc4ea8055109911faa34a862e87cc3c/scripts/evaluate_cgm_forecast.py).
 - Dataset: [BIG IDEAs Lab Glycemic Variability and Wearable Device Data v1.1.3](https://doi.org/10.13026/aw6y-fc44), ODC Attribution v1.0; 16 participants, 36,898 readings, 36,382 contiguous eligible forecast windows. All 17 source file checksums matched the publisher.
