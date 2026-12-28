@@ -66,3 +66,10 @@ Status/evidence of every product (TRL, real-data source, validation): dashboard 
 This repository currently reports Public visibility. Before archiving unpublished manuscripts or exposing reviewer/editorial correspondence, confirm the repository's intended audience and access policy. The 49-record report in `audits/` contains editorial decision summaries but no full email bodies.
 - iEOR (Ai-ithub/iEOR) was inspected read-only. Source oil2.csv is missing from the repository; the committed CSVs are already transformed and new_dfs.csv has an empty date column in all 6,015 rows. Notebook metrics contain preprocessing leakage and no validated field-performance basis. Current readiness is provisionally TRL 2–3; see audits/IEOR-DATA-PROVENANCE-AND-TRL-2026-12-17.md. Direct write to Ai-ithub/iEOR returned 403; no code was changed there.
 - EORScreen manuscript lineage is now corrected: GEOEN47559 was declined on 24 Nov due to post-rebranding scope change; same-title follow-up EGYR-D-26-05440 was received by Energy Reports on 7 Dec and returned on 16 Dec for author corrections, not rejected. Complete corrections in the active EGYR record only.
+
+
+### 2026-12-28 editorial reconciliation and verified remediation
+
+- [Editorial action register](audits/editorial-audit-2026-12-28.md) and [machine-readable audit](audits/editorial-audit-2026-12-28.json).
+- [iEMS steel benchmark](https://github.com/parsasohrab1/khalij-Intelligent-Energy-Carbon-and-Sustainability-Management-System/commit/c7eaddc950cb559561b63bf89440f31704de5056) — real-data trained model and temporal test, no false TRL5 claim.
+- [ControlTune measured dryer benchmark](https://github.com/parsasohrab1/articles-ControlTune/commit/c1403f692d54d80a21d128b621d376d89e43be9f) — independent chronological holdout; see remediation gate before creating a submission pack.
