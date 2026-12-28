@@ -24,3 +24,9 @@ Scope: 342 recent publisher-message metadata records; 291 retrospective decision
 ## Editorial record actions
 
 58 distinct record-level items, not unique article products. See [structured action register](editorial-audit-2026-12-28.json). Older case states are not evidence of later portal changes. For technical rejections, the experimental work queue is open unless a measured, reproducible result and required independent validation are established.
+
+## Supplemental 28 December validation
+
+- [ClinCal cross-site study](https://github.com/parsasohrab1/articles-ClinCal/commit/f4dbcdd946b2e185d911ab3c7041a22ac72ea9dc): 920 real observations, four leave-one-site-out source models and independent within-target calibration/test samples. At calibration n=20, macro Brier 0.16768 unchanged, 0.13320 intercept-only, 0.14606 shrunk. At n=50: 0.16744, 0.12903, 0.13401 respectively. Simple baseline wins; no general superiority or TRL5 claim. Three new unit tests and four existing test functions pass; four artifacts reloaded.
+- Five additional historical decisions were read in full and corrected. 13 historical source conflicts remain for exact portal/email verification. The register now contains 63 record-level items.
+- [ControlTune main pointer](https://github.com/parsasohrab1/articles-ControlTune/commit/3a7e81026f58912ce36ea99a5986c1eb4cd68ad0) links the complementary measured-dryer study without overwriting heat-exchanger work.
