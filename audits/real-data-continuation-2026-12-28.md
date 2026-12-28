@@ -1,0 +1,16 @@
+## Continuation — three additional real-data remediation studies
+
+- **Smart Triage** — [validated product commit](https://github.com/parsasohrab1/inno-medical-triage/commit/8d2529f692e642fa4980a50bddc8d021475f22a9). MIMIC-IV-ED Demo v2.2 (real retrospective ED encounters): 222 source records; 3 unit tests; five trained artifact reloads passed. Only 64 total / 56 labeled patients at one center; low singleton yield 18.84%; external clinical validation and relevant-environment safety required. Not a clinical tool.
+- **OmicsGuard** — [validated product commit](https://github.com/parsasohrab1/articles-OmicsGuard/commit/e8b27b9ecb175ac1f11bda292cf5424460b70c28). mixOmics breast.TCGA real curated expression subset (150 train/70 holdout): 220 source records; 2 protocol tests and five artifact reloads passed. mRNA-only outperforms multi-omics fusion; upstream preprocessing independence unknown, original holdout from same source, not independent hospital. No validated biomarker claim. Require external multi-center data and relevant environment.
+- **TeleCare-AI** — [validated product commit](https://github.com/parsasohrab1/inno-medical-telecare/commit/e99d4aa4434c35c118d5cb92573e2b97fbfb46e4). UCI Diabetes, AIM 1994 longitudinal patient logs: 13531 source records; 2 protocol tests and two artifact reloads passed. Historical patient logs with scheduled logical timestamps, large absolute error; no deterioration label or fixed forecast horizon, no clinical deployment. Independent real home-monitoring workflow/safety needed.
+
+- Smart Triage: patient-disjoint 207 labeled visits / 56 labeled patients; AUROC 0.6799, Brier 0.22833 vs 0.25445 prevalence baseline. Patient-all-visits coverage 91.07%; singleton yield 18.84%.
+- OmicsGuard: 150 train/70 holdout; mRNA-only 97.14% accuracy vs common fusion 94.29%; no multi-omics superiority claim.
+- TeleCare: 70 patients, 14 test patients/2,838 next-record forecasts; MAE 57.56 vs persistence 69.82 mg/dL; absolute errors large and not clinical.
+- LeakGraph: official physical testbed source metadata and SHA manifest acquired; Hydrophone download HTTP 403, no numeric data or training. [Access gate](https://github.com/parsasohrab1/articles-LeakGraph-/commit/56d75d77dabf4b412d9eef7f1596499af2198daf).
+
+### New verified scope decisions
+- GEOEN48048: not a technical rejection; scope rebranding. Candidate Computers & Chemical Engineering; Subscription; publisher states no publication fee. [Publisher](https://www.sciencedirect.com/science/journal/00981354). Check actual manuscript, match product repository and confirm no duplicate active filing; strengthen process-monitoring comparisons and candidate journal scope; no new submission yet.
+- GEOEN48047: not a technical rejection; scope rebranding. Candidate Petroleum Research; Open access; publisher explicitly fully waives APC for submissions before 31 December 2033, verify at submission. [Publisher](https://www.keaipublishing.com/en/journals/petroleum-research/open-access/). Match product repository, check manuscript versions/active host, verify fee waiver and field-level validation prior to any submission.
+
+Raw person-level records are downloaded locally, not redistributed in public repositories; checksummed reproducibility and aggregate model evidence are included. None of the three proves TRL5. No portal submission or transfer performed.
