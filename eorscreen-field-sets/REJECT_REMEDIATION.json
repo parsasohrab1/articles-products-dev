@@ -1,6 +1,6 @@
 {
   "reject": "GEOEN transfer",
-  "host": "SPE Reservoir Evaluation / applied EOR",
+  "host": "SPE Journal — Reservoir Engineering (conditional subscription candidate)",
   "figs": [
     "fig01_overall.png",
     "fig02_family.png",
@@ -8,5 +8,22 @@
     "fig04_scope.png",
     "fig05_chem_weak.png",
     "fig06_chem_miss.png"
-  ]
+  ],
+  "previous_host_label": "SPE Reservoir Evaluation / applied EOR",
+  "scope_review": {
+    "checked": "2027-01-01",
+    "basis": "Expanded journal explicitly covers IOR/EOR, reservoir performance prediction and uncertainty/risk; former SPE Reservoir Evaluation & Engineering consolidated into SPE Journal in January 2024.",
+    "sources": [
+      "https://onepetro.org/sj/pages/about",
+      "https://onepetro.org/ree",
+      "https://jpt.spe.org/creating-our-energy-future-the-value-of-publishing-technical-papers-for-your-career"
+    ],
+    "fee_route": "Traditional subscription route described by SPE as no APC; check current author-specific terms. No optional OA or payment authorized.",
+    "hold": "Same-title EGYR-D-26-05440 author-return remains unresolved; GEOEN47559 previously transferred there, GEOEN48038 rejected for scope. Confirm exclusivity and exact manuscript before any new filing; no live portal or new Gmail decision verified in this run. Energy Reports official listed APC USD 3700 excluding taxes; waiver unverified.",
+    "energy_reports_source": "https://www.sciencedirect.com/journal/energy-reports/about/insights",
+    "product_repo": "https://github.com/Ai-ithub/iEOR",
+    "product_head_reviewed": "273e776cc4782b4b5ff4ba3ab2b5eb2883a05ddb",
+    "product_review": "SRS lists expected not measured outcomes. CSV and ONNX files present; inspected documentation lacks provenance, license and independent performance evidence. run_test.py references missing oil1.ipynb in a different path, synthetic/real column equality not field validation. Product write denied HTTP 403; no training or TRL upgrade. Exact DOCX and field-level evidence require further review.",
+    "submission": "not submitted; no change in decision status"
+  }
 }
