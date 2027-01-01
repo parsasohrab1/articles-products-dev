@@ -46,7 +46,7 @@ CI is configured but not yet verified.
 TRL 4 retained. TRL 5 requires verified relevant-environment pilot, hydrologist
 review, prospective high-flow performance and signed acceptance criteria.
 No final submission of HYDROL91215 or related WRENG-8097/HEENG records until current
-portal exclusivity is checked. Five external sites were unseen by this specific
-model; overlap with the separate 120-gauge paper has not been established.
+portal exclusivity is checked. All five test sites were held out of this model's fit and calibration.
+[Station audit](STATION_AUDIT_2027-01-01.md): two of five also appear in FlowCover.
 Do not present this as a 120-gauge rerun. No claim of scientific novelty or
 operational hazard readiness is made. 
